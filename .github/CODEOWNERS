@@ -1,0 +1,24 @@
+# Gate policy and files that can change what the gates inspect.
+/.github/ @htnirybalahsin-a11y
+/AGENTS.md @htnirybalahsin-a11y
+/.agents/skills/** @htnirybalahsin-a11y
+/.gitattributes @htnirybalahsin-a11y
+/scripts/ @htnirybalahsin-a11y
+/tests/ @htnirybalahsin-a11y
+**/conftest.py @htnirybalahsin-a11y
+**/pytest.ini @htnirybalahsin-a11y
+**/pyproject.toml @htnirybalahsin-a11y
+**/setup.cfg @htnirybalahsin-a11y
+**/tox.ini @htnirybalahsin-a11y
+**/ruff.toml @htnirybalahsin-a11y
+**/.ruff.toml @htnirybalahsin-a11y
+**/mypy.ini @htnirybalahsin-a11y
+**/.mypy.ini @htnirybalahsin-a11y
+/.pre-commit-config.yaml @htnirybalahsin-a11y
+/requirements*.txt @htnirybalahsin-a11y
+/Makefile @htnirybalahsin-a11y
+/package.json @htnirybalahsin-a11y
+/tsconfig*.json @htnirybalahsin-a11y
+/eslint.config.* @htnirybalahsin-a11y
+/.github/workflows/ @htnirybalahsin-a11y
+/scripts/verify.py @htnirybalahsin-a11y
