@@ -1,0 +1,15 @@
+repos:
+  - repo: local
+    hooks:
+      - id: project-check
+        name: Project checks (Ruff, mypy, pytest)
+        language: system
+        entry: make check
+        pass_filenames: false
+        always_run: true
+      - id: scan-markers
+        name: Reject new suppression and skip markers
+        language: system
+        entry: python -I scripts/anti_bypass.py HEAD
+        pass_filenames: false
+        always_run: true
